@@ -15,5 +15,5 @@ Add Tailwind CSS classes to `public/index.html` (by including the Tailwind CDN l
 Apply inline CSS to highlight the three main areas of expertise (Cycling, Data Science, Cybersecurity) using accent colors like cycling yellow (#ffd700) or energetic green (#5cb85c) for borders, highlights, or hover effects. Style the project highlights section with subtle cards or boxes that maintain the professional look while incorporating these energetic accent colors to reflect your cycling passion.
 
 ### Step 4
-- [ ] Add polished finishing touches including styled social links and responsive spacing
+- [x] Add polished finishing touches including styled social links and responsive spacing
 Create visually appealing inline-styled links for GitHub and LinkedIn in the footer with appropriate icons or styled buttons using the blue and yellow-green color scheme. Ensure all text has proper line-height for readability, add subtle visual hierarchy through font sizes and weights, and polish the overall page with consistent spacing, professional typography, and a cohesive color palette throughout.
