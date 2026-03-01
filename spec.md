@@ -3,7 +3,7 @@
 ## Requirements
 
 ### Step 1
-- [ ] Create the basic HTML structure with semantic sections for the personal website
+- [x] Create the basic HTML structure with semantic sections for the personal website
 Set up the HTML skeleton in `public/index.html` with a header containing your name and title, followed by semantic sections for: bio/introduction, professional skills (cycling, data science, cybersecurity), project highlights, and social/professional links (GitHub, LinkedIn). Use appropriate HTML5 semantic tags like `<header>`, `<section>`, and `<footer>`.
 
 ### Step 2
