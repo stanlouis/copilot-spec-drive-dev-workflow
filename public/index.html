@@ -4,57 +4,64 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Stanley — Cycling, Data Science, Cybersecurity</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <header>
-    <h1>Stanley</h1>
-    <p>Cycling | Data Science | Cybersecurity</p>
+<body class="bg-slate-50 font-sans text-gray-700">
+  <header class="bg-blue-900 text-white py-12 px-6">
+    <div class="max-w-2xl mx-auto">
+      <h1 class="text-4xl font-bold mb-2">Stanley</h1>
+      <p class="text-blue-200 text-lg">Cycling | Data Science | Cybersecurity</p>
+    </div>
   </header>
 
-  <main>
-    <section id="bio">
-      <h2>About</h2>
-      <p>A professional passionate about cycling, data science, and cybersecurity. I combine analytical thinking with a love for the open road.</p>
+  <main class="max-w-2xl mx-auto px-6 py-12">
+    <section id="bio" class="mb-10">
+      <h2 class="text-2xl font-bold text-blue-900 mb-4">About</h2>
+      <p class="text-lg leading-relaxed mb-4">A professional passionate about cycling, data science, and cybersecurity. I combine analytical thinking with a love for the open road.</p>
     </section>
 
-    <section id="skills">
-      <h2>Professional Skills</h2>
-      <article>
-        <h3>Cycling</h3>
-        <p>Enthusiast and advocate for sustainable transportation and outdoor adventure.</p>
-      </article>
-      <article>
-        <h3>Data Science</h3>
-        <p>Expertise in data analysis, machine learning, and deriving actionable insights from complex datasets.</p>
-      </article>
-      <article>
-        <h3>Cybersecurity</h3>
-        <p>Knowledge in security principles, threat analysis, and building secure systems.</p>
+    <section id="skills" class="mb-10">
+      <h2 class="text-2xl font-bold text-blue-900 mb-6">Professional Skills</h2>
+      <div class="space-y-6">
+        <article class="border-l-4 border-blue-900 pl-6 py-4">
+          <h3 class="text-xl font-semibold text-blue-900 mb-2">Cycling</h3>
+          <p class="text-gray-600 leading-relaxed">Enthusiast and advocate for sustainable transportation and outdoor adventure.</p>
+        </article>
+        <article class="border-l-4 border-blue-900 pl-6 py-4">
+          <h3 class="text-xl font-semibold text-blue-900 mb-2">Data Science</h3>
+          <p class="text-gray-600 leading-relaxed">Expertise in data analysis, machine learning, and deriving actionable insights from complex datasets.</p>
+        </article>
+        <article class="border-l-4 border-blue-900 pl-6 py-4">
+          <h3 class="text-xl font-semibold text-blue-900 mb-2">Cybersecurity</h3>
+          <p class="text-gray-600 leading-relaxed">Knowledge in security principles, threat analysis, and building secure systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="mb-10">
+      <h2 class="text-2xl font-bold text-blue-900 mb-6">Featured Projects</h2>
+      <article class="bg-white border border-blue-100 rounded-lg p-6 shadow-sm">
+        <h3 class="text-xl font-semibold text-blue-900 mb-2">Project Highlight</h3>
+        <p class="text-gray-600 leading-relaxed">A notable project combining my interests in data science and practical applications.</p>
       </article>
     </section>
 
-    <section id="projects">
-      <h2>Featured Projects</h2>
-      <article>
-        <h3>Project Highlight</h3>
-        <p>A notable project combining my interests in data science and practical applications.</p>
-      </article>
-    </section>
-
-    <section id="contact">
-      <h2>Connect</h2>
-      <p>Find me on professional platforms:</p>
+    <section id="contact" class="mb-10">
+      <h2 class="text-2xl font-bold text-blue-900 mb-4">Connect</h2>
+      <p class="text-lg mb-4">Find me on professional platforms:</p>
       <nav>
-        <ul>
-          <li><a href="https://github.com">GitHub</a></li>
-          <li><a href="https://linkedin.com">LinkedIn</a></li>
+        <ul class="flex gap-4">
+          <li><a href="https://github.com" class="text-blue-900 font-semibold hover:text-blue-700 transition-colors">GitHub</a></li>
+          <li><a href="https://linkedin.com" class="text-blue-900 font-semibold hover:text-blue-700 transition-colors">LinkedIn</a></li>
         </ul>
       </nav>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Stanley. All rights reserved.</p>
+  <footer class="bg-blue-900 text-white py-8 px-6 mt-12">
+    <div class="max-w-2xl mx-auto text-center">
+      <p>&copy; 2026 Stanley. All rights reserved.</p>
+    </div>
   </footer>
 </body>
 </html>
