@@ -7,7 +7,7 @@
 Set up the HTML skeleton in `public/index.html` with a header containing your name and title, followed by semantic sections for: bio/introduction, professional skills (cycling, data science, cybersecurity), project highlights, and social/professional links (GitHub, LinkedIn). Use appropriate HTML5 semantic tags like `<header>`, `<section>`, and `<footer>`.
 
 ### Step 2
-- [ ] Apply professional corporate styling with deep blue color scheme using Tailwind CSS
+- [x] Apply professional corporate styling with deep blue color scheme using Tailwind CSS
 Add Tailwind CSS classes to `public/index.html` (by including the Tailwind CDN link in the head) to create a professional, corporate aesthetic using deep blue (`bg-blue-900`, `text-blue-900`) for headers and accents. Apply Tailwind's utility classes for padding (`px-6`, `py-8`), spacing (`space-y-4`), typography (`font-sans`, `text-lg`), and layout (`max-w-2xl`, `mx-auto`) to establish readable content with centered alignment on a light background (`bg-slate-50`).
 
 ### Step 3
